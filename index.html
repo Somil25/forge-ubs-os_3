@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FORGE OS — UBS Growth & Demand Engine</title>
+  <meta name="description" content="Performance-led growth • Risk-controlled capital • Project-driven demand" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logoMark" aria-hidden="true"></div>
+      <div>
+        <div class="brandName">FORGE OS</div>
+        <div class="brandSub">UBS Growth & Demand Engine</div>
+      </div>
+    </div>
+
+    <div class="pillRow">
+      <div class="pill">Performance-led growth</div>
+      <div class="pill">Risk-controlled capital</div>
+      <div class="pill">Project-driven demand</div>
+    </div>
+
+    <div class="rightMeta">
+      <div class="mini">Demo build</div>
+      <div class="stamp" id="buildStamp"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <button class="tab active" data-tab="hq" aria-controls="hq" aria-selected="true">
+      <span class="tabIcon">⌂</span> HQ Control Tower
+    </button>
+    <button class="tab" data-tab="dealer" aria-controls="dealer" aria-selected="false">
+      <span class="tabIcon">⛭</span> Dealer View
+    </button>
+    <button class="tab" data-tab="modules" aria-controls="modules" aria-selected="false">
+      <span class="tabIcon">▦</span> Modules Marketplace
+    </button>
+    <button class="tab" data-tab="grid" aria-controls="grid" aria-selected="false">
+      <span class="tabIcon">◎</span> Bharat Grid
+    </button>
+  </nav>
+
+  <main class="wrap">
+    <section id="hq" class="screen"></section>
+    <section id="dealer" class="screen" hidden></section>
+    <section id="modules" class="screen" hidden></section>
+    <section id="grid" class="screen" hidden></section>
+  </main>
+
+  <footer class="footer">
+    <div class="muted">Tip: Select a store in Dealer View → open Modules → click Activate (logs to Google Sheet).</div>
+    <div class="muted">If something breaks: check API deploy access = “Anyone”.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
